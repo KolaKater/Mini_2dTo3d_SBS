@@ -13,6 +13,9 @@ Convert a 2D image or video into a 3D Side-by-Side (SBS) image / video.
 >
 > Images can use any strength. **Video: Auto only.** In the app, when a video is selected the Strength slider is disabled and forced to `Auto`.
 <img width="1041" height="831" alt="图片" src="https://github.com/user-attachments/assets/349e2dc2-2784-46c7-a932-db247f959ce8" />
+<img width="1041" height="831" alt="图片" src="https://github.com/user-attachments/assets/f383deb5-a36a-4e99-be3c-7d03655b4981" />
+
+<img width="1041" height="831" alt="图片" src="https://github.com/user-attachments/assets/5aefb317-55b0-4bd8-90bf-bf5ebe04512e" />
 
 ---
 
