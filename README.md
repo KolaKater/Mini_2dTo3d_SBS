@@ -57,7 +57,7 @@ Video keeps its original audio. No re-encoding of audio.
 ## Models / Credits
 
 - Depth Pro 2: Apple, 2026. Research use only.
-- `LightInpaintV1` / `LightVideoInpaintV1` — video inpaint, by Nagadomi: https://github.com/nagadomi
+- `LightInpaintV1` / `LightVideoInpaintV1` — video inpaint, by Nagadomi
 
 ## Author / Contact
 
