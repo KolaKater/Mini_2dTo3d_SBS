@@ -12,6 +12,7 @@ Convert a 2D image or video into a 3D Side-by-Side (SBS) image / video.
 > Tested: with any non-Auto strength, video output looks very bad — edges tear, holes grow / shrink frame-to-frame, and the whole video flickers.
 >
 > Images can use any strength. **Video: Auto only.** In the app, when a video is selected the Strength slider is disabled and forced to `Auto`.
+<img width="1041" height="831" alt="图片" src="https://github.com/user-attachments/assets/349e2dc2-2784-46c7-a932-db247f959ce8" />
 
 ---
 
