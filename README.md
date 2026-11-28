@@ -57,6 +57,7 @@ Video keeps its original audio. No re-encoding of audio.
 |---|---|
 | Video flickers / shakes | Make sure Strength is `Auto`. Non-Auto strengths break video. |
 | First install is slow | Normal. The GPU setup download is large. |
+| 2GB VRAM can work for small images with "Low VRAM" on. For large images, use smaller images or CPU mode if you get a CUDA out of memory error.|
 
 ## Models / Credits
 
